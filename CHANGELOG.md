@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.14 - 2026-11-29
+
+- Align with official DSH `0.2.3-alpha.3` host environment; update development dependencies and compatibility lists across localized READMEs, and complete compatibility regression across all supported hosts (`0.2.2-rc.1` through `0.2.3-alpha.3`).
+- Enforce clean dependency resolution on every isolated host compatibility check and standardize official registry URLs in build lockfiles for reproducible releases.
+
+[简体中文](CHANGELOG.zh-CN.md)
+
 ## 1.0.13 - 2026-11-24
 
 - Align with official DSH `0.2.3-alpha.2` host environment; upgrade development dependencies and complete compatibility regression across all supported hosts.
