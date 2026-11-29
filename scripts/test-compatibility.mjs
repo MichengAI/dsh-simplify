@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -29,6 +29,8 @@ for (const version of versions) {
   mkdirSync(directory, { recursive: true });
   const log = join(directory, 'verification.log');
   writeFileSync(log, '', 'utf8');
+  rmSync(join(directory, 'node_modules'), { recursive: true, force: true });
+  rmSync(join(directory, 'package-lock.json'), { force: true });
   console.log(`\nDSH ${version}：准备独立宿主`);
   try {
     const pin = cordis[version];
