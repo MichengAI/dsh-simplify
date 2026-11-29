@@ -12,6 +12,7 @@ const cordis = {
   '0.2.2-rc.4': '4.1.0',
   '0.2.2-rc.5': '4.1.0',
   '0.2.3-alpha.2': '4.2.0-alpha.1',
+  '0.2.3-alpha.3': '4.2.0-alpha.2',
 };
 const versions = process.argv.slice(2);
 const supported = Object.keys(cordis);
@@ -50,7 +51,7 @@ for (const version of versions) {
       writeFileSync(log, `${readFileSync(log, 'utf8')}\n$ node ${args.join(' ')}\n${result.stdout ?? ''}${result.stderr ?? ''}`, 'utf8');
       if (result.error || result.status !== 0) throw new Error(result.error?.message ?? `${args.at(-1)} 失败；详见 ${log}`);
     };
-    run([process.env.npm_execpath, 'install', '--ignore-scripts', '--legacy-peer-deps', '--no-audit', '--no-fund']);
+    run([process.env.npm_execpath, 'install', '--ignore-scripts', '--legacy-peer-deps=false', '--no-audit', '--no-fund']);
     for (const name of ['@deepseek-ai/dsh-commands', '@deepseek-ai/dsh-subprocess-local']) {
       const installed = JSON.parse(readFileSync(join(directory, 'node_modules', name, 'package.json'), 'utf8'));
       if (installed.version !== version) throw new Error(`${name} 误装为 ${installed.version}`);
