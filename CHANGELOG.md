@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.15 - 2026-12-07
+
+- Align with official DSH `0.2.3-alpha.4` host environment (`@deepseek-ai/cordis` `4.2.0-alpha.3`); update development dependencies and compatibility lists across all 9 localized READMEs, and complete compatibility regression across all supported hosts (`0.2.2-rc.1` through `0.2.3-alpha.4`) plus live `dsh web` verification.
+- Expand dependency validation in `tests/peers.test.mjs` to check every `@deepseek-ai/dsh-*` development dependency automatically, preventing partial version drift on future host upgrades.
+
+[简体中文](CHANGELOG.zh-CN.md)
+
 ## 1.0.14 - 2026-11-29
 
 - Align with official DSH `0.2.3-alpha.3` host environment; update development dependencies and compatibility lists across localized READMEs, and complete compatibility regression across all supported hosts (`0.2.2-rc.1` through `0.2.3-alpha.3`).
