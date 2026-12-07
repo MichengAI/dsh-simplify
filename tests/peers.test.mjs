@@ -19,7 +19,9 @@ test('宿主兼容列表收缩至 0.2.2-rc.1 起及 0.2.x 代际范围，开发�
   for (const v of ['0.1.0-rc.8', '0.1.7-rc.2', '0.2.0-rc.1', '0.2.0-rc.2', '0.2.1-rc.1', '0.2.1-rc.5', '0.2.2-alpha.1', '0.3.0-alpha.1', '0.3.0']) {
     assert.equal(semver.satisfies(v, host, { includePrerelease: true }), false);
   }
-  for (const name of ['@deepseek-ai/dsh-commands', '@deepseek-ai/dsh-llm', '@deepseek-ai/dsh-subprocess', '@deepseek-ai/dsh-client-ui-commands', '@deepseek-ai/dsh-client-ui-primitives', '@deepseek-ai/dsh-subprocess-local']) {
+  const dshDevDeps = Object.keys(dev).filter(name => name.startsWith('@deepseek-ai/dsh-'));
+  assert.ok(dshDevDeps.length >= 6);
+  for (const name of dshDevDeps) {
     assert.equal(dev[name], '0.2.3-alpha.4');
   }
   assert.equal(dev['@deepseek-ai/cordis'], '4.2.0-alpha.3');
