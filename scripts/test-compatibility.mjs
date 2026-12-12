@@ -7,13 +7,9 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const cordis = {
   '0.2.2-rc.1': '4.1.0',
-  '0.2.2-rc.2': '4.1.0',
-  '0.2.2-rc.3': '4.1.0',
-  '0.2.2-rc.4': '4.1.0',
   '0.2.2-rc.5': '4.1.0',
-  '0.2.3-alpha.2': '4.2.0-alpha.1',
-  '0.2.3-alpha.3': '4.2.0-alpha.2',
   '0.2.3-alpha.4': '4.2.0-alpha.3',
+  '0.3.0-alpha.1': '4.2.0-alpha.4',
 };
 const versions = process.argv.slice(2);
 const supported = Object.keys(cordis);
