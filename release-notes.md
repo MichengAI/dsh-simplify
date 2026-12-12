@@ -1,13 +1,15 @@
 ## 简体中文
 
-- 对齐官方最新 DSH `0.2.3-alpha.4` 宿主环境（`@deepseek-ai/cordis` `4.2.0-alpha.3`），更新开发依赖与全量 9 份多语言说明书中的兼容版本列表，并完成全系已支持宿主版本（`0.2.2-rc.1` 至 `0.2.3-alpha.4`）兼容性回归与真实 `dsh web` 宿主验证。
-- 强化 `tests/peers.test.mjs` 的开发依赖校验，改为自动覆盖全部 `@deepseek-ai/dsh-*` 开发依赖，避免后续升级宿主版本时出现局部漏改。
+- 支持新版 DSH `0.3.0-alpha.1` 宿主（以及后续 `0.3.x` 版本）：升级 DSH 之后 `/simplify` 继续可用，不再被提示不兼容而停用。
+- 老宿主不受影响：`0.2.2-rc.1` 起的全部 `0.2.x` 版本继续支持，同代升级无需重装插件。
+- 已在 `0.2.2-rc.1`、`0.2.2-rc.5`、`0.2.3-alpha.4`、`0.3.0-alpha.1` 四个代表性宿主版本上完成兼容回归，并在真实 `dsh web` 中确认输入框敲 `/` 时的「简化」条目、图标与当前界面语言文案正常显示。
 
 [English](CHANGELOG.md)
 
 ## English
 
-- Align with official DSH `0.2.3-alpha.4` host environment (`@deepseek-ai/cordis` `4.2.0-alpha.3`); update development dependencies and compatibility lists across all 9 localized READMEs, and complete compatibility regression across all supported hosts (`0.2.2-rc.1` through `0.2.3-alpha.4`) plus live `dsh web` verification.
-- Expand dependency validation in `tests/peers.test.mjs` to check every `@deepseek-ai/dsh-*` development dependency automatically, preventing partial version drift on future host upgrades.
+- Support the new DSH `0.3.0-alpha.1` host (and later `0.3.x` releases): after upgrading DSH, `/simplify` keeps working instead of being reported incompatible and disabled.
+- Older hosts are unaffected: every `0.2.x` release from `0.2.2-rc.1` onward stays supported, and same-generation upgrades need no reinstall.
+- Verified on four representative hosts (`0.2.2-rc.1`, `0.2.2-rc.5`, `0.2.3-alpha.4`, `0.3.0-alpha.1`), plus a live `dsh web` check that typing `/` shows the Simplify entry with its icon and current-interface-language copy.
 
 [简体中文](CHANGELOG.zh-CN.md)

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.16 - 2026-12-12
+
+- Support the new DSH `0.3.0-alpha.1` host (and later `0.3.x` releases): after upgrading DSH, `/simplify` keeps working instead of being reported incompatible and disabled.
+- Older hosts are unaffected: every `0.2.x` release from `0.2.2-rc.1` onward stays supported, and same-generation upgrades need no reinstall.
+- Verified on four representative hosts (`0.2.2-rc.1`, `0.2.2-rc.5`, `0.2.3-alpha.4`, `0.3.0-alpha.1`), plus a live `dsh web` check that typing `/` shows the Simplify entry with its icon and current-interface-language copy.
+
+[简体中文](CHANGELOG.zh-CN.md)
+
 ## 1.0.15 - 2026-12-07
 
 - Align with official DSH `0.2.3-alpha.4` host environment (`@deepseek-ai/cordis` `4.2.0-alpha.3`); update development dependencies and compatibility lists across all 9 localized READMEs, and complete compatibility regression across all supported hosts (`0.2.2-rc.1` through `0.2.3-alpha.4`) plus live `dsh web` verification.
