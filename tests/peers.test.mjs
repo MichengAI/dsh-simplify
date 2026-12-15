@@ -8,7 +8,7 @@ const peers = manifest.peerDependencies;
 const dev = manifest.devDependencies;
 const host = '>=0.2.2-rc.1 <0.4.0-0';
 
-test('宿主兼容列表支持 0.2.2-rc.1 起至 0.3.x 代际范围，开发依赖对齐 0.3.0-rc.1', () => {
+test('宿主兼容列表支持 0.2.2-rc.1 起至 0.3.x 代际范围，开发依赖对齐 0.3.0-rc.2', () => {
   assert.equal(manifest.engines?.dsh, host);
   for (const name of ['@deepseek-ai/dsh-commands', '@deepseek-ai/dsh-llm', '@deepseek-ai/dsh-subprocess', '@deepseek-ai/dsh-client-ui-commands', '@deepseek-ai/dsh-client-ui-primitives']) {
     assert.equal(peers[name], host);
@@ -22,7 +22,7 @@ test('宿主兼容列表支持 0.2.2-rc.1 起至 0.3.x 代际范围，开发依�
   const dshDevDeps = Object.keys(dev).filter(name => name.startsWith('@deepseek-ai/dsh-'));
   assert.ok(dshDevDeps.length >= 6);
   for (const name of dshDevDeps) {
-    assert.equal(dev[name], '0.3.0-rc.1');
+    assert.equal(dev[name], '0.3.0-rc.2');
   }
   assert.equal(dev['@deepseek-ai/cordis'], '4.2.0');
   assert.equal(peers['@deepseek-ai/cordis'], '>=4.1.0 <5');
