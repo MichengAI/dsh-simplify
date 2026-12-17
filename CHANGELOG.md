@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.20 - 2026-12-18
+
+- Verification baseline moved to DeepSeek Harness `0.3.0-rc.4`: `/simplify`, Git change scoping, and slash command UI all work normally on DeepSeek Harness `0.3.0-rc.4`, preserving backward compatibility from `0.2.2-rc.1` onward.
+- Support matrix and documentation updated: compatibility verification covers `0.2.2-rc.1`, `0.2.2-rc.5`, `0.3.0-rc.1`, `0.3.0-rc.2`, `0.3.0-rc.3`, and `0.3.0-rc.4`, with all localized READMEs updated.
+
 ## 1.0.19 - 2026-12-16
 
 - Verification baseline moved to DeepSeek Harness `0.3.0-rc.3`: `/simplify`, Git change scoping, and slash command UI all work normally on DeepSeek Harness `0.3.0-rc.3`, preserving backward compatibility from `0.2.2-rc.1` onward.
