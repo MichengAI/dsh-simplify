@@ -66,8 +66,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # macOS arm64 (macos-latest) 容量受限长时间排队时临时改用 Intel runner。
-        os: [ubuntu-latest, windows-latest, macos-15-intel]
+        os: [ubuntu-latest, windows-latest, macos-latest]
     defaults:
       run:
         shell: pwsh
