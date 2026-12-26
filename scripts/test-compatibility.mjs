@@ -14,6 +14,7 @@ const cordis = {
   '0.3.0-rc.4': '4.2.1',
   '0.3.0-rc.5': '4.2.1',
   '0.4.0-alpha.1': '4.2.2-alpha.3',
+  '0.4.0-alpha.2': '4.2.2-alpha.4',
 };
 const versions = process.argv.slice(2);
 const supported = Object.keys(cordis);

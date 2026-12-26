@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.22 - 2026-12-26
+
+- Added DeepSeek Harness `0.4.0-alpha.2` compatibility: `/simplify`, Git change scoping, and the slash command UI (including icon and localized copy) all work normally on DeepSeek Harness `0.4.0-alpha.2`, while preserving backward compatibility from `0.2.2-rc.1` onward.
+- Updated compatibility matrix and documentation: added `0.4.0-alpha.2` to the compatibility matrix and updated all localized READMEs.
+
 ## 1.0.21 - 2026-12-24
 
 - Added DeepSeek Harness `0.4.0-alpha.1` support (and later `0.4.x` releases): `/simplify`, Git change scoping, and slash command UI all work normally on DeepSeek Harness `0.4.0-alpha.1` without requiring routine plugin version bumps, while preserving full backward compatibility from `0.2.2-rc.1` onward.
