@@ -1,6 +1,6 @@
 import type { Context } from '@deepseek-ai/cordis';
 import type { CommandInvocation, CommandResult } from '@deepseek-ai/dsh-commands';
-declare module '@deepseek-ai/dsh-llm' {
+declare module '@deepseek-ai/dsh-llm/types' {
     interface MessageSourceMap {
         /** 宿主没有共享的 `plugin` kind，生产者必须声明自己的 kind 才能入队。 */
         'michengai-simplify': {

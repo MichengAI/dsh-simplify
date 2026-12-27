@@ -1,12 +1,13 @@
 import type { Context } from '@deepseek-ai/cordis';
 import type { CommandInvocation, CommandResult } from '@deepseek-ai/dsh-commands';
 import { createUserMessage } from '@deepseek-ai/dsh-llm';
+import type {} from '@deepseek-ai/dsh-llm/types';
 import { parseArgs } from './args.js';
 import { createGitRunner } from './exec.js';
 import { collectReview } from './git.js';
 import { buildPrompt } from './prompt.js';
 
-declare module '@deepseek-ai/dsh-llm' {
+declare module '@deepseek-ai/dsh-llm/types' {
   interface MessageSourceMap {
     /** 宿主没有共享的 `plugin` kind，生产者必须声明自己的 kind 才能入队。 */
     'michengai-simplify': { readonly kind: 'michengai-simplify' }
